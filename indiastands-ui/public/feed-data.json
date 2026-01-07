@@ -1,0 +1,108 @@
+{
+  "zones": [
+    "India (National)",
+    "Telangana",
+    "Hyderabad \u2014 Gachibowli",
+    "Hyderabad \u2014 Kukatpally",
+    "Andhra Pradesh",
+    "Vijayawada \u2014 Benz Circle",
+    "Karnataka",
+    "Bengaluru \u2014 Whitefield"
+  ],
+  "posts": [
+    {
+      "id": "p1",
+      "title": "Fix potholes near Gachibowli Flyover service road",
+      "content": "Multiple deep potholes are causing accidents and traffic jams during peak hours. Request GHMC to repair urgently.",
+      "zones": [
+        "Hyderabad \u2014 Gachibowli",
+        "Telangana",
+        "India (National)"
+      ],
+      "status": "LIVE",
+      "createdAt": "2026-01-04T21:54:24.679509Z",
+      "views24h": 1850,
+      "poll": {
+        "options": [
+          {
+            "key": "FOR",
+            "label": "For",
+            "votes": 92
+          },
+          {
+            "key": "AGAINST",
+            "label": "Against",
+            "votes": 6
+          },
+          {
+            "key": "NEUTRAL",
+            "label": "Neutral",
+            "votes": 18
+          }
+        ]
+      }
+    },
+    {
+      "id": "p2",
+      "title": "Improve garbage collection schedule in Kukatpally (Sector 5)",
+      "content": "Garbage trucks are irregular for the last 2 weeks. Please enforce daily pickup and place additional bins.",
+      "zones": [
+        "Hyderabad \u2014 Kukatpally",
+        "Telangana"
+      ],
+      "status": "LIVE",
+      "createdAt": "2026-01-04T16:54:24.679509Z",
+      "views24h": 990,
+      "poll": {
+        "options": [
+          {
+            "key": "FOR",
+            "label": "For",
+            "votes": 61
+          },
+          {
+            "key": "AGAINST",
+            "label": "Against",
+            "votes": 3
+          },
+          {
+            "key": "NEUTRAL",
+            "label": "Neutral",
+            "votes": 9
+          }
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "title": "Request speed breakers near school at Benz Circle",
+      "content": "Vehicles overspeed during school hours. Add speed breakers, zebra crossing, and signage to improve safety.",
+      "zones": [
+        "Vijayawada \u2014 Benz Circle",
+        "Andhra Pradesh"
+      ],
+      "status": "ADMIN_REVIEW",
+      "createdAt": "2026-01-03T22:54:24.679509Z",
+      "views24h": 520,
+      "poll": {
+        "options": [
+          {
+            "key": "FOR",
+            "label": "For",
+            "votes": 34
+          },
+          {
+            "key": "AGAINST",
+            "label": "Against",
+            "votes": 2
+          },
+          {
+            "key": "NEUTRAL",
+            "label": "Neutral",
+            "votes": 8
+          }
+        ]
+      }
+    }
+  ]
+}
